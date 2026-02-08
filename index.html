@@ -1,0 +1,66 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+       <meta charset="UTF-8">
+    <link rel="shortcut icon" href="images/fav-icon.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor care HTMl, CSS, & JS Project</title>
+
+    <!-- google font link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    
+    <!-- font awesome cdn link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+     
+    <!-- tailwind cdn link -->
+     <script src="https://cdn.tailwindcss.com"></script>
+
+     <!-- tailwind edit -->
+    <script>
+         tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary' : '#00856F',
+                        'brand-green-light' : '#DCE9E2',
+                        'brand-green-light-02' : '#F7F9F9',
+                        'brand-beige' : '#FFFAF1', 
+                        'brand-green-hover' : '#00453A',
+                    }
+                }
+            }
+        }
+  </script>
+
+    <!-- link style.css -->
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <section class="md:py-20 py-10">
+      <!-- container -->
+      <div class="container max-w-screen-xl mx-auto p-4 text-center">
+
+         <!--service title-->
+          <div class="service-content">
+            <p class="text-primary text-lg mb-4 mt-12">SERVIÇOS</p>
+            <h2 class="text-3xl md:text-5xl md:leading-snug font-bold sm:w-1/2 mx-auto mb-12">Como podemos ajudá-lo a se sentir melhor?</h2>
+          </div>
+
+         <!-- service-container -->
+          <div id="service-container"  class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12 text-left service-container">
+            <!-- service-container -->
+
+          </div>
+      </div>
+    </section>
+
+    
+    <!-- js script tags -->
+
+    <script src="js/services.js"></script>
+ </body>
+ </html>
